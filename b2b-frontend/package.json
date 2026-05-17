@@ -6,9 +6,12 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "preview": "opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare deploy"
   },
   "dependencies": {
+    "@opennextjs/cloudflare": "^1.19.10",
     "@sanity/image-url": "^2.1.1",
     "lucide-react": "^1.14.0",
     "next": "16.2.6",
@@ -16,6 +19,7 @@
     "next-sanity": "^12.4.5",
     "react": "19.2.4",
     "react-dom": "19.2.4",
+    "wrangler": "^4.92.0",
     "zustand": "^5.0.13"
   },
   "devDependencies": {
