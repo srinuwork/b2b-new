@@ -4,11 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "opennextjs-cloudflare build",
-    "start": "opennextjs-cloudflare start",
-    "lint": "eslint",
+    "build": "next build",
+    "cf-build": "opennextjs-cloudflare build",
     "preview": "opennextjs-cloudflare preview",
-    "deploy": "opennextjs-cloudflare deploy"
+    "deploy": "opennextjs-cloudflare deploy",
+    "lint": "eslint"
   },
   "dependencies": {
     "@opennextjs/cloudflare": "^1.19.10",
